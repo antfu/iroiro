@@ -4,8 +4,12 @@
 
 <p align='center'><sup>色々な色</sup></p>
 <pre align='center'>
-npx <b>iroiro</b> <em>&lt;color-name&gt;</em>
+npx <b>iroiro</b> <em>[color-name]</em> <em>[limit]</em>
 </pre>
+
+<p align='center'>Run without arguments to print all colors.</p>
+
+<p align='center'>Pass an optional numeric <code>limit</code> to reduce the number of results returned for a color query.</p>
 
 <p align='center'>
 <img src="https://user-images.githubusercontent.com/11247099/95227462-b9960080-0830-11eb-89c7-2a27b65566fb.png" width='550'/>
